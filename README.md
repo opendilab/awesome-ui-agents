@@ -64,6 +64,12 @@ format:
 
 #### 2026
 
+- [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286)
+  - Sungguk Cha
+  - Key: real-time visual control, event order, row identity after sorting
+  - ExpEnv: [TickCUA Boards](https://huggingface.co/datasets/sungguk/TickCUA-Boards), live Chromium job lists
+  - [code](https://huggingface.co/sungguk/TickCUA-0.2M) · [demo](https://sunggukcha.github.io/tickcua/)
+
 - [PerceptUI: LLM Agents as Human-Aligned Synthetic Users for UI/UX Evaluation](https://arxiv.org/abs/2606.05697)
   - Nicolas Bougie, Xiaotong Ye, Gian Maria Marconi, Narimasa Watanabe
   - Key: persona-conditioned UI/UX evaluation, contrastive reflection fine-tuning, reflective prompt evolution
