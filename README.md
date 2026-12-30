@@ -64,6 +64,11 @@ format:
 
 #### 2026
 
+- [Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget](https://arxiv.org/abs/2612.00985)
+  - Henry Yuan
+  - Key: single-pass mobile GUI grounding, 1,280-token visual budget, 4B vision-language model, vision-only iOS agent
+  - ExpEnv: ScreenSpot-v2, iOSWorld
+
 - [PerceptUI: LLM Agents as Human-Aligned Synthetic Users for UI/UX Evaluation](https://arxiv.org/abs/2606.05697)
   - Nicolas Bougie, Xiaotong Ye, Gian Maria Marconi, Narimasa Watanabe
   - Key: persona-conditioned UI/UX evaluation, contrastive reflection fine-tuning, reflective prompt evolution
